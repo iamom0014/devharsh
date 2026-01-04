@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Harsh Rathod, freelance software developer specializing in creating custom websites and mobile apps for clients. Expert in web development, app development, and digital solutions.">
+  <meta name="keywords" content="freelance software developer, web development, app development, client websites, mobile apps, Harsh Rathod, freelancer">
+  <title>Harsh Rathod - Freelance Software Developer | Websites & Apps for Clients</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+  <!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+</head>
+
+<body class="bg-black text-white">
+
+<!-- HEADER -->
+<header class="bg-gradient-to-r from-[#0a0a0a] to-[#14141a] py-6 px-4 flex items-center justify-between relative">
+  <div class="flex items-center gap-2">
+    <!-- <img src="images/Modern TechSeva Logo Design.png" alt="Logo" class="w-15 h-12"> -->
+    <span class="font-semibold text-lg">TechSeva</span>
+  </div>
+  <!-- Hamburger Button for Mobile -->
+  <button id="hamburger" class="block md:hidden text-white focus:outline-none">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+    </svg>
+  </button>
+  <nav class="hidden md:flex space-x-6">
+    <a href="#" class="hover:text-lime-400">Home</a>
+    <!-- <a href="#" class="hover:text-lime-400">About</a> -->
+    <a href="projects.html" class="hover:text-lime-400">Projects</a>
+    <!-- <a href="blog.html" class="hover:text-lime-400">Blog</a> -->
+
+    <a href="#contact" class="hover:text-lime-400">Contact</a>
+  </nav>
+  <div class="hidden md:flex space-x-4">
+
+    <a href="https://linkedin.com/in/rharsh04/"><img src="https://cdn.jsdelivr.net/npm/simple-icons/icons/linkedin.svg" class="w-5 h-5 invert"></a>
+    
+
+    <!-- Instagram -->
+    <a href="https://instagram.com/imsigma04"><img src="https://cdn.jsdelivr.net/npm/simple-icons/icons/instagram.svg" class="w-5 h-5 invert"></a>
+
+
+  </div>
+</header>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden bg-black bg-opacity-95 fixed inset-0 z-50 flex flex-col items-center justify-center space-y-6 md:hidden">
+  <nav class="flex flex-col space-y-4 text-center">
+    <a href="#" class="text-white hover:text-lime-400 text-lg" onclick="closeMenu()">Home</a>
+    <a href="projects.html" class="text-white hover:text-lime-400 text-lg" onclick="closeMenu()">Projects</a>
+    <!-- <a href="blog.html" class="text-white hover:text-lime-400 text-lg" onclick="closeMenu()">Blog</a> -->
+    <a href="#contact" class="text-white hover:text-lime-400 text-lg" onclick="closeMenu()">Contact</a>
+  </nav>
+  <div class="flex space-x-4">
+    <a href="https://linkedin.com/in/rharsh04/" onclick="closeMenu()"><img src="https://cdn.jsdelivr.net/npm/simple-icons/icons/linkedin.svg" class="w-6 h-6 invert"></a>
+    
+    <a href="https://instagram.com/imsigma04" onclick="closeMenu()"><img src="https://cdn.jsdelivr.net/npm/simple-icons/icons/instagram.svg" class="w-6 h-6 invert"></a>
+  </div>
+  <!-- Close Button -->
+  <button id="close-menu" class="absolute top-4 right-4 text-white focus:outline-none">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+    </svg>
+  </button>
+</div>
+<!-- ABOUT ME HERO SECTION -->
+<!-- ABOUT ME HERO SECTION -->
+<section class="bg-black text-white py-16 px-6 md:px-12">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+
+    <!-- Profile Image -->
+    <div class="w-full md:w-3/5" data-aos="fade-right" data-aos-delay="200" data-aos-duration="1000">
+      <img src="images/photo_6291846623440604223_y.jpg" alt="Your Photo" class="rounded-2xl w-full max-w-lg mx-0" />
+    </div>
+
+    <!-- Text Content -->
+    <div class="w-full md:w-2/5 text-left" data-aos="fade-left" data-aos-delay="400" data-aos-duration="1000">
+      <h1 class="text-xl md:text-4xl font-semibold leading-tight mb-4">
+        I am a freelance software developer,<br />
+        creating websites and apps for clients <span class="text-gray-400">worldwide.</span>
+      </h1>
+      <p class="text-gray-400 mb-6 text-xs md:text-sm">
+        Hi, I’m Harsh Rathod, a freelance software developer with over 4 years of experience specializing in custom web and app development.
+      </p>
+      <a href="resume.pdf" download class="inline-block bg-lime-400 text-black font-semibold px-4 py-2 rounded-full hover:bg-lime-300 transition text-xs md:text-sm">
+        Download resume ⬇️
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNICAL SKILLS SECTION -->
+<section class="py-16 px-4">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-semibold text-center mb-8">Technical Skills</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-[#14141a] p-6 rounded-lg" data-aos="fade-up" data-aos-delay="0" data-aos-duration="800">
+        <h3 class="text-lg font-semibold mb-4 text-lime-400">Languages</h3>
+        <p class="text-gray-400">HTML, CSS, JavaScript, PHP, Dart, C, C++</p>
+      </div>
+      <div class="bg-[#14141a] p-6 rounded-lg" data-aos="fade-up" data-aos-delay="150" data-aos-duration="800">
+        <h3 class="text-lg font-semibold mb-4 text-lime-400">Frameworks & Libraries</h3>
+        <p class="text-gray-400">React.js, Node.js, Express.js, Flutter, PHP, Bootstrap</p>
+        <p class="text-gray-500 text-sm mt-2">2022-2024</p>
+      </div>
+      <div class="bg-[#14141a] p-6 rounded-lg" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">
+        <h3 class="text-lg font-semibold mb-4 text-lime-400">Databases</h3>
+        <p class="text-gray-400">MongoDB, MySQL</p>
+        <p class="text-gray-500 text-sm mt-2">2020-2021</p>
+      </div>
+      <div class="bg-[#14141a] p-6 rounded-lg" data-aos="fade-up" data-aos-delay="450" data-aos-duration="800">
+        <h3 class="text-lg font-semibold mb-4 text-lime-400">AI & Automation</h3>
+        <p class="text-gray-400">n8n (Workflow Automation), Prompt Engineering, Conversational AI Communication</p>
+      </div>
+      <div class="bg-[#14141a] p-6 rounded-lg" data-aos="fade-up" data-aos-delay="600" data-aos-duration="800">
+        <h3 class="text-lg font-semibold mb-4 text-lime-400">Mobile & Web Development</h3>
+        <p class="text-gray-400">Flutter , REST APIs, Responsive Design</p>
+      </div>
+      <div class="bg-[#14141a] p-6 rounded-lg" data-aos="fade-up" data-aos-delay="750" data-aos-duration="800">
+        <h3 class="text-lg font-semibold mb-4 text-lime-400">Tools & Platforms</h3>
+        <p class="text-gray-400">VS Code, Firebase, XAMPP, Postman, Git, GitHub, Docker</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECENT WORK LABEL -->
+<div class="max-w-7xl mx-auto py-6 px-4">
+  <p class="text-gray-400 text-sm uppercase flex items-center gap-2">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transform rotate-[-45deg]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+    </svg>
+    Some Recent Work
+  </p>
+</div>
+
+<!-- RECENT WORK LINK -->
+<section class="max-w-7xl mx-auto px-4 pb-12 text-center">
+  <a href="projects.html" class="inline-block bg-lime-400 text-black font-semibold px-6 py-3 rounded-full hover:bg-lime-300 transition">Here is my recent work ⬇️</a>
+</section>
+
+
+
+<!-- COMPANY LOGOS -->
+
+
+<!-- CTA -->
+<section class="py-16 px-4">
+  <div class="max-w-3xl mx-auto bg-lime-400 text-black text-center rounded-xl py-10 px-6">
+    <h2 class="text-3xl md:text-4xl font-semibold mb-4">Ready to Build Your Website or App?</h2>
+    <p class="mb-6">Let's discuss your project and bring your ideas to life with custom web development and mobile app solutions. I'm available for freelance opportunities and full-time roles.</p>
+    <a href="#contact" class="inline-block bg-black text-lime-400 font-semibold px-6 py-3 rounded-full shadow hover:scale-105 transition">Let's Talk ⬇️</a>
+  </div>
+</section>
+
+
+
+
+<section id="contact" class="py-16 px-4 max-w-4xl mx-auto">
+  <h2 class="text-3xl md:text-4xl font-semibold text-center mb-8">Book a Free Consultation</h2>
+
+  <form action="https://formspree.io/f/mnngwyrw" method="POST" class="space-y-4 bg-[#14141a] p-6 rounded-lg" id="contactForm">
+    <div class="mb-2 text-yellow-400 text-sm">[Note: This form securely sends data via Formspree.]</div>
+    <div id="formMsg" class="text-sm mb-2 hidden"></div>
+
+    <div>
+      <label class="block mb-1">Name</label>
+      <input type="text" name="name" required class="w-full p-3 bg-black border border-gray-700 rounded text-white focus:border-lime-400" minlength="2" maxlength="50">
+    </div>
+
+    <div>
+      <label class="block mb-1">Email</label>
+      <input type="email" name="email" required class="w-full p-3 bg-black border border-gray-700 rounded text-white focus:border-lime-400">
+    </div>
+
+    <div>
+      <label class="block mb-1">Phone</label>
+      <input type="tel" name="phone" class="w-full p-3 bg-black border border-gray-700 rounded text-white focus:border-lime-400" pattern="[0-9]{10,15}">
+    </div>
+
+    <div>
+      <label class="block mb-1">Message</label>
+      <textarea name="message" rows="4" required class="w-full p-3 bg-black border border-gray-700 rounded text-white focus:border-lime-400" minlength="10" maxlength="500"></textarea>
+    </div>
+
+    <button type="submit" class="w-full bg-lime-400 text-black font-semibold py-3 rounded hover:bg-lime-500 transition">Send Message</button>
+  </form>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center py-8 text-gray-500 text-sm">
+  &copy; Copyright <span class="text-lime-400 font-semibold">TechSeva</span> All Rights Reserved.
+</footer>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800, // animation duration in ms
+    once: true,    // only animate once
+  });
+</script>
+<script>
+// Mobile menu toggle
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+const closeMenuBtn = document.getElementById('close-menu');
+
+function toggleMenu() {
+  mobileMenu.classList.toggle('hidden');
+}
+
+function closeMenu() {
+  mobileMenu.classList.add('hidden');
+}
+
+if (hamburger) {
+  hamburger.addEventListener('click', toggleMenu);
+}
+
+if (closeMenuBtn) {
+  closeMenuBtn.addEventListener('click', closeMenu);
+}
+
+// Close menu when clicking outside
+if (mobileMenu) {
+  mobileMenu.addEventListener('click', function(e) {
+    if (e.target === mobileMenu) {
+      closeMenu();
+    }
+  });
+}
+
+
+
+
+// </script>
+
+<!-- Formspree submission handling -->
+<script>
+const contactForm = document.getElementById('contactForm');
+const formMsg = document.getElementById('formMsg');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', function(e) {
+    // Let Formspree handle the submission, but show a message
+    setTimeout(() => {
+      formMsg.textContent = 'Thank you! Your message has been sent successfully.';
+      formMsg.style.color = '#a3e635';
+      formMsg.classList.remove('hidden');
+      contactForm.reset();
+    }, 1000); // Delay to allow Formspree processing
+  });
+}
+</script>
+
+
+
+</body>
+</html>
